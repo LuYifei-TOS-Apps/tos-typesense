@@ -1,0 +1,33 @@
+{
+  "id": "typesense",
+  "recipe": "typesense-v1",
+  "version": "30.2.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-typesense#readme",
+  "official": "https://typesense.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Typesense",
+      "auth": "Typesense",
+      "descript": "Index documents and serve instant, typo-tolerant search from your NAS.",
+      "important": "Use the HTTP API on port 8108 from a trusted network. Retrieve the generated bootstrap key from the Docker terminal.",
+      "release_note": "Initial TOS release for Typesense 30.2."
+    },
+    "zh-cn": {
+      "name": "Typesense",
+      "auth": "Typesense",
+      "descript": "在 NAS 上为文档建立索引，提供支持错别字容忍的即时搜索。",
+      "important": "请在可信网络内访问 8108 端口的 HTTP API，并在 Docker 终端中读取自动生成的初始密钥。",
+      "release_note": "首次发布 Typesense 30.2 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Typesense",
+      "auth": "Typesense",
+      "descript": "在 NAS 上為文件建立索引，提供支援錯字容忍的即時搜尋。",
+      "important": "請在受信任的網絡內存取連接埠 8108 的 HTTP API，並在 Docker 終端機中讀取自動產生的初始金鑰。",
+      "release_note": "首次發佈 Typesense 30.2 的 TOS 安裝套件。"
+    }
+  }
+}
